@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Hand-Controlled Particle Morphing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="info">
+        <h1>Hand-Controlled 3D Particles</h1>
+        <p>👆 <strong>Index Finger:</strong> Move hand to translate particle system</p>
+        <p>👌 <strong>Pinch (Index + Thumb):</strong> Scale down & randomize colors</p>
+        <p>⌨️ <strong>Shapes:</strong> Press <kbd>1</kbd> Heart | <kbd>2</kbd> Saturn | <kbd>3</kbd> Sphere</p>
+        <p id="status">Status: Initializing Hand Tracking...</p>
+    </div>
+    <video id="input_video" playsinline></video>
+
+    <!-- External CDN Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+    <!-- Main Application Logic -->
+    <script src="app.js"></script>
+</body>
+</html>

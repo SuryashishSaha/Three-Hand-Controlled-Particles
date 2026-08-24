@@ -1,0 +1,17 @@
+{
+  "name": "threejs-hand-particles",
+  "version": "1.0.0",
+  "description": "Interactive 3D particle morphing using Three.js and MediaPipe Hand Tracking",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "threejs",
+    "mediapipe",
+    "hand-tracking",
+    "webgl",
+    "particles"
+  ],
+  "license": "MIT"
+}
